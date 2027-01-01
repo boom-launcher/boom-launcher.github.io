@@ -24,12 +24,12 @@
 
 | Minecraft | Java | Servidor local | Tela dividida (2 janelas) | Controle | BOOM TV |
 |---|---:|---|---|---|---|
-| **26.4.1** | 25 | ✅ Validado | ✅ Validado | Mod opcional | Em breve |
-| **26.3** | 25 | ✅ Validado | ✅ Validado | Mod opcional | ✅ Sim |
-| **1.21.11** | 21 | ✅ Validado | ✅ Validado | Mod opcional | Em breve |
-| **1.21.4** | 21 | ✅ Validado | ✅ Validado | Mod opcional | Em breve |
-| **1.21.1** | 21 | ✅ Validado | ✅ Validado | Mod opcional | Em breve |
-| **1.20.1** | 17 | ✅ Validado | ✅ Validado | Mod opcional | Em breve |
+| **26.4.1** | 25 | ✅ Validado | ✅ Validado | ✅ Automático (Controlify) | Em breve |
+| **26.3** | 25 | ✅ Validado | ✅ Validado | ✅ Automático (Controlify) | ✅ Sim |
+| **1.21.11** | 21 | ✅ Validado | ✅ Validado | ✅ Automático (Controlify) | Em breve |
+| **1.21.4** | 21 | ✅ Validado | ✅ Validado | ✅ Automático (Controlify) | Em breve |
+| **1.21.1** | 21 | ✅ Validado | ✅ Validado | ✅ Automático (Controlify) | Em breve |
+| **1.20.1** | 17 | ✅ Validado | ✅ Validado | ✅ Automático (Controlify) | Em breve |
 | **1.16.5** | 8 | ✅ Validado | ✅ Validado | Mod opcional | Em breve |
 | **1.12.2** | 8 | ✅ Validado | ✅ Validado | Mod opcional | Em breve |
 | **1.8.9** | 8 | ✅ Validado | ✅ Validado | Mod opcional | Em breve |

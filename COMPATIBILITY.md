@@ -24,12 +24,12 @@
 
 | Minecraft | Java | Dedicated server | Split-screen (2 windows) | Controller | BOOM TV |
 |---|---:|---|---|---|---|
-| **26.4.1** | 25 | ✅ Verified | ✅ Verified | Optional mod | Soon |
-| **26.3** | 25 | ✅ Verified | ✅ Verified | Optional mod | ✅ Yes |
-| **1.21.11** | 21 | ✅ Verified | ✅ Verified | Optional mod | Soon |
-| **1.21.4** | 21 | ✅ Verified | ✅ Verified | Optional mod | Soon |
-| **1.21.1** | 21 | ✅ Verified | ✅ Verified | Optional mod | Soon |
-| **1.20.1** | 17 | ✅ Verified | ✅ Verified | Optional mod | Soon |
+| **26.4.1** | 25 | ✅ Verified | ✅ Verified | ✅ Auto (Controlify) | Soon |
+| **26.3** | 25 | ✅ Verified | ✅ Verified | ✅ Auto (Controlify) | ✅ Yes |
+| **1.21.11** | 21 | ✅ Verified | ✅ Verified | ✅ Auto (Controlify) | Soon |
+| **1.21.4** | 21 | ✅ Verified | ✅ Verified | ✅ Auto (Controlify) | Soon |
+| **1.21.1** | 21 | ✅ Verified | ✅ Verified | ✅ Auto (Controlify) | Soon |
+| **1.20.1** | 17 | ✅ Verified | ✅ Verified | ✅ Auto (Controlify) | Soon |
 | **1.16.5** | 8 | ✅ Verified | ✅ Verified | Optional mod | Soon |
 | **1.12.2** | 8 | ✅ Verified | ✅ Verified | Optional mod | Soon |
 | **1.8.9** | 8 | ✅ Verified | ✅ Verified | Optional mod | Soon |
